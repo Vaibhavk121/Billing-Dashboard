@@ -1,0 +1,31 @@
+const Search = () => {
+  return (
+    <div>
+      <svg
+        width="52"
+        height="52"
+        viewBox="0 0 52 52"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <rect width="52" height="52" rx="8" fill="#FFB056" />
+        <path
+          d="M25 33C29.4183 33 33 29.4183 33 25C33 20.5817 29.4183 17 25 17C20.5817 17 17 20.5817 17 25C17 29.4183 20.5817 33 25 33Z"
+          stroke="white"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M34.9999 34.9999L30.6499 30.6499"
+          stroke="white"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </div>
+  );
+};
+
+export default Search;
