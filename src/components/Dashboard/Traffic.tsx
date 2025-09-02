@@ -1,6 +1,4 @@
 import { LineChart } from "@mui/x-charts";
-import Visitorcard from "../Visitorcard";
-import ConversionCard from "../ConversionCard";
 
 const Traffic = () => {
   return (
@@ -11,11 +9,23 @@ const Traffic = () => {
       </div>
 
       <div className="flex flex-row justify-between mb-5">
-        <div className="w-1/2 shadow-2xl rounded-xl">
-          <Visitorcard />
+        <div className="bg-white rounded-lg shadow-md p-4 w-64">
+          <div className="flex justify-between items-start">
+            <span className="text-gray-500 text-sm font-medium">
+              Store Visits
+            </span>
+            <span className="text-green-500 text-sm font-semibold">+ 22%</span>
+          </div>
+          <div className="mt-2 text-3xl font-semibold text-gray-900">8950</div>
         </div>
-        <div className="w-1/2 shadow-2xl rounded-xl">
-          <ConversionCard />
+        <div className="bg-white rounded-lg shadow-md p-4 w-64">
+          <div className="flex justify-between items-start">
+            <span className="text-gray-500 text-sm font-medium">
+              Visitors
+            </span>
+            <span className="text-[#FF8901] text-sm font-semibold">- 24%</span>
+          </div>
+          <div className="mt-2 text-3xl font-semibold text-gray-900">1520</div>
         </div>
       </div>
       <LineChart

@@ -1,18 +1,42 @@
 import { BarChart } from "@mui/x-charts";
 
 const Dashboardcard = () => {
+  
+  const dataset = [
+  { day: 20, value: 3500 },
+  { day: 22, value: 7200 },
+  { day: 24, value: 5000 },
+  { day: 26, value: 5200 },
+  { day: 28, value: 3900 },
+  { day: 30, value: 4700 },
+  { day: 2, value: 3200 },
+  { day: 4, value: 6800,}, 
+  { day: 6, value: 4200 },
+  { day: 8, value: 2100 },
+  { day: 10, value: 8500 },
+  { day: 12, value: 5000 },
+  { day: 14, value: 3800 },
+  { day: 16, value: 4900 },
+];
+
   return (
-    <div className="w-[904px] h-[420px] bg-white rounded-lg shadow-black-500 m-5 p-5">
-      <div className="flex flex-row justify-between">
-        <h1 className="text-2xl font-bold">Dashboard</h1>
-        <p className=" text-[#6B7280] right-0.5">Advanced Report {"->"} </p>
-      </div>
-      <BarChart
-        xAxis={[{ data: ["group A", "group B", "group C"] }]}
-        series={[{ data: [4, 3, 5] }, { data: [1, 6, 3] }, { data: [2, 5, 6] }]}
-        height={300}
-      />
-    </div>
+    <BarChart
+      dataset={dataset}
+      xAxis={[{ scaleType: "band", dataKey: "day" }]}
+      series={[
+        {
+          dataKey: "value",
+          color: "#FF4D4F",
+        },
+      ]}
+      height={300}
+      yAxis={[{ min: 0, max: 8500 }]}
+      slotProps={{
+        bar: {
+          radius: 6, // rounded bars
+        },
+      }}
+    />
   );
 };
 
